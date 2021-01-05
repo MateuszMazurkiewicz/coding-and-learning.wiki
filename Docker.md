@@ -22,8 +22,8 @@ Dockerfile Commands:
 * `WORKDIR` (change directory), 
 * `COPY` (copy form local to docker image), 
 * `EXPOSE` (expose port), 
-* `CMD` [...] (command to run in container with `docker run`)
-* `ENTRYPOINT` (command to run in container with `docker run 'parameters'` with parameters from terminal)
+* `CMD [...]` (command to run in container with `docker run` or to pass default parameter after `ENTRYPOINT`)
+* `ENTRYPOINT [...]` (command to run in container with `docker run 'parameters'` with parameters from terminal)
 
 Docker Commands:
 
