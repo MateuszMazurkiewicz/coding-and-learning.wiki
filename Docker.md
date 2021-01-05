@@ -4,3 +4,17 @@ Resources:
 
 Notes:
 
+Docker - container management software
+Docker Image - file, comprised of multiple layers, that is used to execute code in Docker Container
+Docker Container - running instance of Docker Image
+
+VM vs. Docker - VM uses virtualized hardware (using Hypervisor) and guest Operating System on it (heavy), Docker Container virtualizes OS (light and portable)
+
+Docker Hub - repository of basic Docker Images
+
+Dockerfile Commands: FROM (define basic image), RUN (run terminal command), WORKDIR (change directory), COPY (copy form local to docker image), EXPOSE (expose port), CMD [...] (command to run in container with `docker run`)
+
+* `docker build` to build image, `-t 'image name':version`.
+* `docker images` to list all images.
+* `docker run`, `-it` runs container in interactive mode, `-p 'port on the Docker host'/'port in the container'` maps port between host and container (default TCP)
+* `docker ps` shows running containers
