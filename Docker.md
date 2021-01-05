@@ -28,12 +28,13 @@ Docker Commands:
 
 * `docker build` to build image, `-t 'image name':version`.
 * `docker images` to list all images.
-* `docker run`, `-it` runs container in interactive mode, `-p 'port on the Docker host'/'port in the container'` maps port between host and container (default TCP)
+* `docker run`, `-it` runs container in interactive mode, `-p 'port on the Docker host'/'port in the container'` maps port between host and container (default TCP), `-v 'host directory':'container directory'`, `-e 'VARIABLE NAME'='value'`
 * `docker ps` shows running containers
 * `docker login -u 'username'`
 * `docker tag 'image id' 'name:tag'`
 * `docker push 'name:tag'`
 * `docker pull 'name:tag'`
+* `docker inspect 'image id'`
 
 ### **Docker-Compose**
 
