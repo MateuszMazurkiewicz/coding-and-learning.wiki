@@ -29,7 +29,7 @@ Docker Commands:
 
 * `docker build` to build image, `-t 'image name':version`.
 * `docker images` to list all images.
-* `docker run`, `-it` runs container in interactive mode, `-p 'port on the Docker host'/'port in the container'` maps port between host and container (default TCP), `-v 'host directory':'container directory'` maps volumes to keep them on host, `-e 'VARIABLE NAME'='value'` sets env variable
+* `docker run`, `-it` runs container in interactive mode, `-p 'port on the Docker host'/'port in the container'` maps port between host and container (default TCP), `-v 'host directory':'container directory'` mounts volumes to keep them on host, `-e 'VARIABLE NAME'='value'` sets env variable
 * `docker ps` shows running containers
 * `docker login -u 'username'`
 * `docker tag 'image id' 'name:tag'`
