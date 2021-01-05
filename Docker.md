@@ -40,7 +40,6 @@ Docker Commands:
 
 ### **Docker-Compose**
 
-* `docker-compose` - takes multiple containers and makes them run together as an application
-Use _docker-compose.yml_ file to define services and volumes
+* `docker-compose` - takes multiple containers and makes them run together as an application. Use _docker-compose.yml_ file to define services, volumes and other parameters for each service
 * `docker-compose up` to run all services, `-d` in detached state
 * `docker-compose down` to stop services
