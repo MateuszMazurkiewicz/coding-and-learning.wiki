@@ -12,7 +12,7 @@ Docker Container - running instance of Docker Image
 
 VM vs. Docker - VM uses virtualized hardware (using Hypervisor) and guest Operating System on it (heavy), Docker Container virtualizes OS (light and portable)
 
-Docker Hub - repository of basic Docker Images
+Docker Hub - repository of Docker Images
 
 ### **Commands**
 
@@ -30,8 +30,14 @@ Docker Commands:
 * `docker images` to list all images.
 * `docker run`, `-it` runs container in interactive mode, `-p 'port on the Docker host'/'port in the container'` maps port between host and container (default TCP)
 * `docker ps` shows running containers
+* `docker login -u 'username'`
+* `docker tag 'image id' 'name:tag'`
+* `docker push 'name:tag'`
+* `docker pull 'name:tag'`
 
 ### **Docker-Compose**
 
-`docker-compose` - takes multiple containers and makes them run together as an application
-Use _docker-compose.yml_ file
+* `docker-compose` - takes multiple containers and makes them run together as an application
+Use _docker-compose.yml_ file to define services and volumes
+`docker-compose up` to run all services, `-d` in detached state
+* `docker-compose down` to stop services
