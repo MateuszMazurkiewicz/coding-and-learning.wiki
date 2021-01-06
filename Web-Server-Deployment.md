@@ -1,4 +1,4 @@
 Resources:
 * [Python Flask Tutorial: Deploying Your Application (Option #1) - Deploy to a Linux Server](https://www.youtube.com/watch?v=goToXTC96Co&list=PL-osiE80TeTs4UjLw5MM6OjgkjFeUxCYH&index=13)
 
-# Steps
+Notes:
