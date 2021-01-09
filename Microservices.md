@@ -5,4 +5,9 @@ Resources:
 Notes:
 
 * [django-cors-headers](https://pypi.org/project/django-cors-headers/) allows in-browser requests to your Django application from other origins. Requires changes in settings.py
-* To create Django db folder called 'products' run `docker-compose exec backend sh` and `python manage.py startapp products`
+* To create Django db (using 'products' as package name):
+1. `docker-compose exec backend sh`
+2. `python manage.py startapp products`
+3. Implement models in models.py module
+4. `python manage.py makemigrations`
+5. `python manage.py migrate`
