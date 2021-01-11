@@ -38,8 +38,12 @@ Docker Commands:
 * `docker pull 'name:tag'`
 * `docker inspect 'image id'`
 
+Example: [[link]](https://github.com/MateuszMazurkiewicz/coding-and-learning/blob/main/Dockerfile)
+
 ### **Docker-Compose**
 
 * `docker-compose` - takes multiple containers and makes them run together as an application. Use _.yml_ file to define services and parameters for each service
 * `docker-compose up` to run all services, `-d` in detached state
 * `docker-compose down` to stop services
+
+Example: [[link]](https://github.com/MateuszMazurkiewicz/coding-and-learning/blob/main/docker-compose.yml)
