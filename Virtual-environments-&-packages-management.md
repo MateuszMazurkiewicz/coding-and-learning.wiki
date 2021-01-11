@@ -7,8 +7,8 @@ Notes:
 
 **Virtual environment**
 * `pip install virtualenv`
-* `python3 -m venv env`
-* `source env/bin/activate`
+* `python -m venv .venv`
+* `source .venv/bin/activate`
 * `deactivate`
 
 **Packages management**
