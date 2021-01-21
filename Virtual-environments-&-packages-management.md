@@ -7,8 +7,8 @@ Notes:
 
 **Virtual environment**
 * `pip install virtualenv`
-* `python -m venv .venv`
-* `source .venv/bin/activate`
+* `python -m venv env`
+* `source env/bin/activate` or `.\env\Scripts\activate` for Windows
 * `deactivate`
 
 **Packages management**
