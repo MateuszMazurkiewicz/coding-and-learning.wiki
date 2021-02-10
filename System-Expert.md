@@ -20,13 +20,14 @@ HTTP: request-response paradigm
 ### [6] Latency And Throughput:
 
 Latency: how long it takes? 
+
 read 1 MB from memory: 250 us < read 1 MB from SSD: 1000us < send 1MB 1Gbps network (no distance): 10k us < read 1MB from HDD: 20k us < 
 packet (very small) CA -> Netherlands -> CA: 150 us
 
 Throughput: how much work can be performed in given amount of time?
 eg. requests per second RPS
 
-### [6] Availability:
+### [7] Availability:
 
 system fault tolerance, odds of server or service being up and running at any point of time
 availability - percentage of up time per year (in nines)
@@ -43,8 +44,29 @@ Redundancy might prevent system failures - multiplying parts.
 Passive redundancy - all parts work at the same time
 Active redundancy - only some parts work while other wait to replace failed ones
 
+### [8] Caching:
 
+Write-through cache: write to cache and DB at the same time
 
+Write-back cache: write to caches, update DB asynchronously 
 
+Caches can become stale if they are not updated.
 
+_REDIS as cache_
+
+Caching is good for static data otherwise it is tricky. / Consistency is not critical. / Only one agent reads and writes.
+
+Eviction policy (limiting/clearing cache): get rid of least recently used / least frequently used / FIFO
+
+### [9] Proxies:
+
+Forward Proxy: server between Client and Server that acts on behalf of Client (Client -> Forward Proxy -> Server)
+
+Reverse Proxy: acts on behalf of Server, request from Client goes to Reverse Proxy first and Reverse Proxy sends it Server
+
+Reverse Proxy can distribute load between servers
+
+(!) Nginx 
+
+### [10] Load Balancers:
 
