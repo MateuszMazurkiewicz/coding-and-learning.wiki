@@ -70,3 +70,10 @@ Reverse Proxy can distribute load between servers
 
 ### [10] Load Balancers:
 
+Hardware/Software Load balancers - software is more flexible
+
+Server Selection Strategy: random / round robin / weighted round robin / based on load or performance / IP based routing - hash IP addresses of clients and use hash to chose server (useful with caches) / path based (servers have roles)
+
+Use multiple load balancers for various parts of system and for redundancy
+
+### [11] Hashing:
