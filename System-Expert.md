@@ -93,3 +93,17 @@ Eventual Consistency: state of the database will eventually reflect writes withi
 (!) Postgres
 
 ### [13] Key-Value Stores:
+
+NoSQL database that's often used for caching and dynamic configuration. DynamoDB, Etcd, Redis (in-memory), ZooKeepr
+
+### [14] Specialized Storage Paradigms:
+
+Blob Storage: GCS, S3
+
+Time Series DB: InfluxDB, Prometheus
+
+Graph DB: multiple levels of relationships in data (naturally forms  graph)
+
+Spatial DB: optimized for storing and querying data like locations on map (Quadtree)
+
+### [15] Replication And Sharding:
