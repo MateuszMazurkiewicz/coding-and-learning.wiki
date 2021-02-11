@@ -80,4 +80,16 @@ Use multiple load balancers for various parts of system and for redundancy
 
 Consistent hashing: https://www.toptal.com/big-data/consistent-hashing
 
-Rendezvous hashing: based on scores for each final available value
+Rendezvous hashing: based on scores for each hash code, allows for minimal re-distribution of mappings when server goes down
+
+### [12] Relational Databases:
+
+DB Index: auxiliary data structure that allows DB to perform certain queries faster. Usually faster reads, but slower writes as index must be also updated
+
+Strong Consistency: AICD transaction
+
+Eventual Consistency: state of the database will eventually reflect writes within a time period
+
+(!) Postgres
+
+### [13] Key-Value Stores:
