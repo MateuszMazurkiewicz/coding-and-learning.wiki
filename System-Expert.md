@@ -80,4 +80,4 @@ Use multiple load balancers for various parts of system and for redundancy
 
 Consistent hashing: https://www.toptal.com/big-data/consistent-hashing
 
-Rendezvous hashing: based on scores for each hash code
+Rendezvous hashing: based on scores for each final available value
