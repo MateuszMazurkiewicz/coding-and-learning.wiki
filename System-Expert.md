@@ -106,4 +106,13 @@ Graph DB: multiple levels of relationships in data (naturally forms  graph)
 
 Spatial DB: optimized for storing and querying data like locations on map (Quadtree)
 
-### [15] Replication And Sharding:
+### [15] Replication and Sharding:
+
+Replication: failure tolerance / decreasing latency
+
+Sharding: data partitioning  - splitting db into two or more pieces to increase throughput of db. Sharding based on region / type of data stored / hash of column
+
+Hot Spot: when some servers receive a lot more traffic than others when sharding key or hashing function are suboptimal
+
+### [16] Leader Election:
+
