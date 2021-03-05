@@ -140,3 +140,7 @@ Graphana / Prometheus
 ### [25] API Design
 
 Swagger
+
+Pagination - offset, limit
+
+Create, Read, Update, Delete, (List)
