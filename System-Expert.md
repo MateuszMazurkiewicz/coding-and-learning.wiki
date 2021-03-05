@@ -116,3 +116,27 @@ Hot Spot: when some servers receive a lot more traffic than others when sharding
 
 ### [16] Leader Election:
 
+Paxos & Raft algorithm for leader election
+Zoo Keeper, etcd used for leader election
+
+### [17] Peer-To-Peer Networks:
+
+Distribute Hash Table - maps data chunks id to peers IP addresses
+
+Gossip Protocol vs Tracker - sharing data in peer-to-peer in uncoordinated way vs central DB
+
+### [18] Polling And Streaming
+
+### [19] Configuration
+
+### [20] Rate Limiting
+
+### [21] Logging And Monitoring
+
+Graphana / Prometheus
+
+### [22] Publish/Subscribe Pattern
+
+### [25] API Design
+
+Swagger
