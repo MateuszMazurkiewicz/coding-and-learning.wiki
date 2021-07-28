@@ -1,8 +1,8 @@
 
 
-setup.cfg
-README.md
-license.txt
+* setup.cfg
+* README.md
+* license.txt
 
 
 cd binomial_package_files
